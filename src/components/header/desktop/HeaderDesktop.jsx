@@ -42,8 +42,8 @@ function HeaderDesktop() {
                         <span className="sr-only">Your Company</span>
                         <img
                             alt="Your Company"
-                            src="https://tailwindui.com/plus-assets/img/logos/mark.svg?color=indigo&shade=300"
-                            className="h-8 w-auto"
+                            src="/images/logo.png"
+                            className="h-10 w-auto"
                         />
                     </a>
                 </div>

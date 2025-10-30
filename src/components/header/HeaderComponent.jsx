@@ -1,7 +1,7 @@
 // region imports
 import {Popover} from '@headlessui/react';
-import HeaderMobile from "./HeaderMobile.jsx";
-import HeaderDesktop from "./HeaderDesktop.jsx";
+import HeaderMobile from "./mobile/HeaderMobile.jsx";
+import HeaderDesktop from "./desktop/HeaderDesktop.jsx";
 
 // endregion
 
@@ -9,7 +9,7 @@ import HeaderDesktop from "./HeaderDesktop.jsx";
 function HeaderComponent() {
     return (
         <>
-            <Popover as="header" className="bg-indigo-600 pb-24">
+            <Popover as="header" className="bg-slate-500 pb-24">
                 <HeaderDesktop/>
 
                 <HeaderMobile/>
