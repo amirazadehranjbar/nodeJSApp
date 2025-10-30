@@ -6,6 +6,7 @@ import {BrowserRouter, Route, Routes} from "react-router";
 import {Provider} from "react-redux";
 import store from "./redux/store.js";
 import ProductsInCategory from "./components/productComponents/ProductsInCategory.jsx";
+import RegisterPage from "./pages/user/auth/RegisterPage.jsx";
 
 createRoot(document.getElementById('root')).render(
     <Provider store={store}>
@@ -14,6 +15,8 @@ createRoot(document.getElementById('root')).render(
                 <Routes>
                     <Route path="/" element={<App/>}/>
                     <Route path="/products/:categoryId" element={<ProductsInCategory/>}/>
+
+                    <Route path="/user/register" element={<RegisterPage/>}/>
                 </Routes>
 
             </StrictMode>

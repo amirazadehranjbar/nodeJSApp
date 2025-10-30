@@ -25,3 +25,4 @@ dist-ssr
 *.sw?
 /api/src/all_code.txt
 /src/all_code.txt
+/src/components/header/headerComponents.txt

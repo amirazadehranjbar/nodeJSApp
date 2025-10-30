@@ -1,6 +1,6 @@
 import {useDispatch, useSelector} from "react-redux";
 import {useEffect} from "react";
-import CategoriesCards from "../CategoriesCards.jsx";
+import CategoriesCards from "./CategoriesCards.jsx";
 import {getCategories} from "../../redux/feature/productReducer.js";
 
 function CategoryList() {

@@ -34,7 +34,7 @@ function GalleryWithSlider({ images, productId }) {
         // Cleanup function
         return () => {
             if (carouselInstance.current) {
-                carouselInstance.current.pause();
+                carouselInstance.current.cycle();
             }
         };
     }, [images]);

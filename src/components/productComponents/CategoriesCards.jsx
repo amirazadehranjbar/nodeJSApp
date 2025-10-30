@@ -2,7 +2,7 @@
 import {DocumentMagnifyingGlassIcon} from '@heroicons/react/20/solid'
 import {useDispatch, useSelector} from "react-redux";
 import {useEffect} from "react";
-import {filterByCategory, getProducts, setSelectedCategory} from "../redux/feature/productReducer.js";
+import {filterByCategory, getProducts, setSelectedCategory} from "../../redux/feature/productReducer.js";
 import {useNavigate} from "react-router";
 
 
