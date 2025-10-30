@@ -10,12 +10,11 @@ export default function Example() {
                                 src="/images/logo.png"
                                 className="h-20 w-auto"
                             />
-                            <h2 className="mt-8 text-2xl/9 font-bold tracking-tight text-gray-900">Sign in to your
-                                account</h2>
+                            <h2 className="mt-8 text-2xl/9 font-bold tracking-tight text-gray-900">Register</h2>
                             <p className="mt-2 text-sm/6 text-gray-500">
-                                Not a member?{' '}
+                                you have account?{' '}
                                 <a href="#" className="font-semibold text-indigo-600 hover:text-indigo-500">
-                                    Start a 14 day free trial
+                                    signin now
                                 </a>
                             </p>
                         </div>
